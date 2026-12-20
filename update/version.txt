@@ -1,0 +1,3 @@
+ver=2026.12.20c
+dll=http://42.192.98.125:8787/update/Fantasy.dll
+sha256=0bf47a9c2bccbb163c21db925cfe6814bea390191b02b5e8dda0e53ba26826a9

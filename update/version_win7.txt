@@ -1,0 +1,3 @@
+ver=2026.12.20c
+dll=http://42.192.98.125:8787/update/Fantasy_Win7.dll
+sha256=7956592e9f9e98d21b8223ce75bfd85242cc44e5d1044e2806c2c2b21a1c0a9a
